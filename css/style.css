@@ -1,0 +1,140 @@
+/* All Common CSS Start  */
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    list-style-type: none;
+}
+
+a,
+a:hover {
+    text-decoration: none;
+    display: inline-block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+
+/* All Common CSS End   */
+
+
+/* Header Part Start  */
+.navbar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+}
+
+.nav-link {
+    color: #DDDD;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Oswald", sans-serif;
+}
+
+.nav-link:hover {
+    color: #1260c7a4;
+}
+
+.HeadRight a {
+    margin: 0 12px;
+    color: #DDDD;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Oswald", sans-serif;
+}
+
+/* Header Part End  */
+.one{
+    background: url(../images/1.jpg) ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+
+}
+.two{
+    background: url(../images/2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+.three{
+    background: url(../images/3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+.overlay{
+    background: rgba(0, 0, 0, 0.8);
+    padding: 300px;
+}
+
+.next{
+font-size: 30px;
+color: rgba(232, 235, 69, 0.829);
+position: absolute;
+top: 50%;
+right: 20px;
+transform: translateY(-50%);
+z-index: 9999;
+}
+.prev{
+font-size: 30px;
+color: rgba(232, 235, 69, 0.829);
+position: absolute;
+top: 50%;
+left: 20px;
+transform: translateY(-50%);
+z-index: 2;
+}
+
+.slick-dots{
+    display: flex;
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+}
+.slick-dots li button{
+    display: none;
+}
+.slick-dots li.slick-active {
+background: #5503c0;
+}
+.slick-dots li{
+    margin: 0 10px;
+    font-size: 0px;
+    height: 15px;
+    background-color: rgba(160, 10, 10, 0.685);
+    padding: 10px 10px;
+    border-radius: 50%;
+}
+
+.back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}
+.back-to-top i{
+    font-size: 50px;
+    color: #990418;
+}
